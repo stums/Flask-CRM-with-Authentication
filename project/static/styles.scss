@@ -1,0 +1,105 @@
+
+$primary-color: #b6977d;
+$title-color: #6f4e37;
+$page-font: "Sour Gummy", sans-serif;;
+
+
+body{
+    background-color: #c0a891;
+    font-family: $page-font;
+    margin:0px;
+    padding:0px;
+
+}
+
+h1{
+    color: $title-color;
+    text-align: center;
+    font-size: 100px;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Horizontally centers items */
+    align-items: center;
+
+}
+
+.stuffs{
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Horizontally centers items */
+    align-items: center;
+    h3{
+        display: flex;
+        flex-direction: column;
+        justify-content: center; /* Horizontally centers items */
+        align-items: center;
+    }
+}
+h4{
+    color: $title-color;
+    text-align: center;
+    font-size: 30px;
+}
+table{
+    width:1200px;
+    margin: 100px;
+    border-collapse: collapse;
+    color:#fff;
+    font-size:30px;
+    margin-left: auto;
+    margin-right: auto;
+    overflow-wrap: break-word;
+    th, td{
+        padding: 10px;
+        border: 10px solid #6f4e37;
+        border-radius: 10px;
+        text-align: center;
+
+        th{
+            background-color: #c0a891;
+            color:#6f4e37;
+        }
+    }
+}
+
+a{
+    display:inline-block;
+    padding:9px 16px;
+    margin:5px;
+    border-radius:10px;
+    background-color: $primary-color;
+    color: #fff;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+
+
+    &:hover{
+        background-color: #a28267;
+    }
+}
+form{
+    padding:20px;
+    border: 1px solid;
+    border-radius: 5px;
+    background-color: #c0a891;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Horizontally centers items */
+    align-items: center;
+}
+
+#add_btn{
+    background-color: #a28267;
+    font-family: $page-font;
+    color: #fff;
+    cursor: pointer;
+    &:hover{
+        background-color: #6f4e37;
+    }
+}
+
+
+
